@@ -1,0 +1,20 @@
+{
+  "name": "RubyRoad",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "user": "ubuntu",
+  "install": "bundle install",
+  "terminals": [
+    {
+      "name": "demo-ui",
+      "command": "bundle exec ruby exe/rubyroad demo --bind 0.0.0.0"
+    }
+  ],
+  "ports": [
+    {
+      "name": "demo-ui",
+      "port": 4567
+    }
+  ]
+}
